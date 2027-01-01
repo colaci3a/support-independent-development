@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://colaci3a.github.io/support-independent-development/sitemap.xml
